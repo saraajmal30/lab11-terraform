@@ -1,0 +1,10 @@
+*.pem
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+*.pem
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
